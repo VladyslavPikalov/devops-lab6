@@ -1,0 +1,11 @@
+{
+  "name": "devops-lab6",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node -e \"console.log('Test passed!');\"",
+    "build": "mkdir -p dist && echo 'build ok' > dist/result.txt"
+  },
+  "dependencies": {
+    "lodash": "^4.17.21"
+  }
+}
